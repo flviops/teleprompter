@@ -1,0 +1,62 @@
+TERMOS DE USO DO TELEPROMPTER
+
+© 2026 Flávio P Silva. Todos os direitos reservados.
+Programa de computador protegido pela Lei nº 9.609/1998 (Lei do Software) e pela
+Lei nº 9.610/1998 (Direitos Autorais).
+
+Ao instalar ou usar o Teleprompter, você concorda com estes termos.
+
+1. USO GRATUITO
+O Teleprompter é gratuito. Você pode usá-lo em quantos computadores quiser, para
+fins pessoais ou profissionais, inclusive para gravar vídeos com fins comerciais.
+O software é licenciado, não vendido; a propriedade intelectual continua com o
+titular.
+
+2. DOAÇÃO
+O programa pode pedir uma doação opcional. A doação é voluntária, não é uma
+compra e não dá direito a suporte, recursos extras ou garantia. Todos os recursos
+funcionam sem doação.
+
+3. REDISTRIBUIÇÃO
+Você pode copiar e repassar o programa a outras pessoas, de graça, desde que
+entregue o pacote original completo e sem alteração, com estes termos e a pasta
+"legal".
+
+4. O QUE NÃO É PERMITIDO
+Salvo autorização por escrito do titular, você não pode:
+  a) vender, alugar ou cobrar de qualquer forma pelo programa;
+  b) distribuir o programa alterado, ou junto com outro software que se instale
+     sem o conhecimento de quem o recebe;
+  c) descompilar, desmontar ou fazer engenharia reversa do programa, exceto na
+     medida em que a lei ou as licenças dos componentes de terceiros (item 5)
+     expressamente o permitam;
+  d) remover ou alterar avisos de direitos autorais e de licença.
+
+5. COMPONENTES DE TERCEIROS
+O programa inclui componentes de terceiros (como Qt/PySide6, Vosk e o modelo de
+voz em português) regidos pelas suas próprias licenças, listadas em
+TERCEIROS.txt. Estes termos não restringem os direitos que essas licenças lhe
+garantem. Em especial, a LGPL permite substituir as bibliotecas Qt e PySide6
+distribuídas com o programa por versões modificadas.
+
+6. PRIVACIDADE
+O programa funciona sem internet e não envia dados a ninguém. O reconhecimento de
+voz acontece no próprio computador; o áudio do microfone não é gravado nem
+transmitido. A única conexão que o programa faz é baixar, quando você confirma,
+o modelo de voz de outro idioma do site do Vosk (alphacephei.com); nada é
+enviado além do pedido do arquivo. O botão de doação só abre a página do PayPal no seu navegador quando
+você clica nele; a partir daí vale a política de privacidade do PayPal.
+Preferências ficam na pasta do usuário (%APPDATA%\Teleprompter) e os modelos de voz
+baixados em %LOCALAPPDATA%\Teleprompter\modelos_voz (na versão portátil, na pasta
+"data" ao lado do programa).
+
+7. SEM GARANTIA
+O programa é fornecido gratuitamente e como está, sem garantia de qualquer tipo.
+O titular não garante que ele atenda a finalidades específicas nem que funcione
+sem interrupções ou erros e, na medida permitida pela lei, não responde por danos
+diretos ou indiretos, lucros cessantes ou perda de gravações.
+
+8. LEI APLICÁVEL
+Estes termos são regidos pelas leis da República Federativa do Brasil, sem
+prejuízo dos direitos que a lei do seu país lhe garanta e que não possam ser
+afastados por contrato.

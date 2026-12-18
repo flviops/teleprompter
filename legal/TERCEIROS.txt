@@ -1,0 +1,48 @@
+COMPONENTES DE TERCEIROS DO TELEPROMPTER
+
+O Teleprompter (© 2026 Flávio P Silva) usa os componentes abaixo, cada um regido
+pela sua própria licença. Os textos completos estão na pasta "licencas", junto a
+este arquivo.
+
+Qt 6 e PySide6 / Shiboken6 6.12.1 (interface gráfica)
+  © The Qt Company Ltd. e colaboradores. Licença: GNU LGPL versão 3
+  (licencas/LGPL-3.0.txt, que complementa licencas/GPL-3.0.txt).
+  As bibliotecas Qt e PySide6 vão como arquivos separados (DLL/PYD) na pasta do
+  programa e podem ser substituídas por versões compatíveis modificadas pelo
+  usuário. Código-fonte: https://download.qt.io/official_releases/ e
+  https://download.qt.io/official_releases/QtForPython/ (versão 6.12.1, sem
+  modificações). Pedidos de cópia do código-fonte desses componentes também
+  podem ser feitos ao titular.
+
+Vosk 0.3.45 (reconhecimento de voz offline) e Kaldi
+  © Alpha Cephei Inc. e colaboradores do Kaldi. Licença: Apache 2.0
+  (licencas/Apache-2.0.txt). https://github.com/alphacep/vosk-api
+
+Modelo de voz vosk-model-small-pt-0.3 (português)
+  © Alpha Cephei Inc. Licença: Apache 2.0 (licencas/Apache-2.0.txt), conforme
+  https://alphacephei.com/vosk/models. Distribuído sem modificações.
+
+PortAudio (captura do microfone)
+  © Ross Bencina e Phil Burk. Licença MIT (texto no aviso do sounddevice e em
+  https://www.portaudio.com/license.html).
+
+sounddevice 0.5.6 — © Matthias Geier. MIT (licencas/sounddevice.txt)
+cffi 2.1.1 — MIT-0 (licencas/cffi.txt)
+pycparser — BSD 3 cláusulas (licencas/pycparser.txt)
+srt — MIT (licencas/srt.txt)
+tqdm — MPL 2.0 e MIT (licencas/tqdm.txt)
+requests — Apache 2.0 (licencas/requests.txt)
+urllib3 — MIT (licencas/urllib3.txt)
+idna — BSD 3 cláusulas (licencas/idna.txt)
+charset-normalizer — MIT (licencas/charset_normalizer.txt)
+certifi — MPL 2.0 (licencas/certifi.txt; https://github.com/certifi/python-certifi)
+websockets — BSD 3 cláusulas (licencas/websockets.txt)
+  (requests, urllib3, idna, charset-normalizer, certifi, tqdm, srt e websockets
+  acompanham o Vosk; o Teleprompter não usa rede.)
+
+Python 3.11 — © Python Software Foundation. Licença PSF (licencas/Python.txt)
+
+Bibliotecas de execução do MinGW-w64 que acompanham o Vosk (libgcc_s_seh-1,
+libstdc++-6, libwinpthread-1): GPL 3 com a Exceção da Biblioteca de Execução do
+GCC, e MIT/BSD para winpthreads; permitem a distribuição com programas de
+qualquer licença.
