@@ -22,6 +22,11 @@ Modelo de voz vosk-model-small-pt-0.3 (português)
   © Alpha Cephei Inc. Licença: Apache 2.0 (licencas/Apache-2.0.txt), conforme
   https://alphacephei.com/vosk/models. Distribuído sem modificações.
 
+Modelos de voz de outros idiomas (vosk-model-small-en-us-0.15, -es-0.42,
+-fr-0.22 e -de-0.15): não vão no pacote; o programa os baixa de
+https://alphacephei.com/vosk/models quando a pessoa escolhe o idioma e confirma.
+  © Alpha Cephei Inc. Licença: Apache 2.0 (licencas/Apache-2.0.txt).
+
 PortAudio (captura do microfone)
   © Ross Bencina e Phil Burk. Licença MIT (texto no aviso do sounddevice e em
   https://www.portaudio.com/license.html).
@@ -38,7 +43,8 @@ charset-normalizer — MIT (licencas/charset_normalizer.txt)
 certifi — MPL 2.0 (licencas/certifi.txt; https://github.com/certifi/python-certifi)
 websockets — BSD 3 cláusulas (licencas/websockets.txt)
   (requests, urllib3, idna, charset-normalizer, certifi, tqdm, srt e websockets
-  acompanham o Vosk; o Teleprompter não usa rede.)
+  acompanham o Vosk. O Teleprompter só usa a rede para baixar, quando a pessoa
+  confirma, o modelo de voz de outro idioma.)
 
 Python 3.11 — © Python Software Foundation. Licença PSF (licencas/Python.txt)
 
