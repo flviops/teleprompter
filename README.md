@@ -20,6 +20,7 @@ It works offline. In voice mode the text follows the words you read.
 - **Timer** on screen (T key), full screen (F11) and keyboard shortcuts. The black-screen button of presentation remotes (B or .) starts and pauses.
 - **Interface** in English, Portuguese, Spanish, French and German.
 - **Scripts:** open a `.txt` or `.md` file, or paste text. Each line is a sentence, `# Title` starts a chapter and `[PAUSE]` marks a long pause.
+- **Prepare for reading:** paste an ordinary text (an article, a post) and one button turns it into short lines that are easier to read aloud. It splits long sentences and cleans up lists, links, emojis and hashtags. In Portuguese texts it also writes numbers, dates and amounts in words. It follows fixed rules, works offline and does not rewrite your text.
 
 ## Download and install
 
@@ -61,6 +62,7 @@ Teleprompter gratuito para Windows, feito para ler roteiros enquanto você grava
 - **Texto legível**, com letra, cores e linha de leitura ajustáveis, temporizador (tecla T), tela cheia (F11) e atalhos. O botão de tela preta dos passadores de slides (B ou .) inicia e pausa.
 - **Interface** em português, inglês, espanhol, francês e alemão.
 - **Roteiro:** abre `.txt` e `.md`, ou aceita texto colado. Cada linha é uma frase, `# Título` começa um capítulo e `[PAUSA]` marca uma pausa longa.
+- **Preparar para leitura:** cole um texto comum (artigo, post) e um botão o transforma em linhas curtas, mais fáceis de ler em voz alta. Ele divide frases longas, limpa listas, links, emojis e hashtags e, em português, escreve números, datas e valores por extenso. Segue regras fixas, funciona sem internet e não reescreve o texto.
 
 **Aviso do Windows.** O programa não é assinado digitalmente, então o Windows pode mostrar *"O Windows protegeu o computador"*. Clique em **Mais informações → Executar assim mesmo**. Cada versão traz o SHA-256 dos arquivos, para você conferir que baixou o pacote original.
 
