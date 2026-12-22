@@ -7,6 +7,8 @@ It works offline. In voice mode the text follows the words you read.
 
 ![Main window](imagens/main-window.png)
 
+![Pasted text after Prepare for reading](imagens/paste-text.png)
+
 ![Reading screen](imagens/reading.png)
 
 ## Features
