@@ -19,6 +19,7 @@ It works offline. In voice mode the text follows the words you read.
   - **By voice:** the text follows the words you read and goes back when you repeat a sentence. Speech recognition runs on your computer. Portuguese is included; English, Spanish, French and German are downloaded once, after you confirm.
 - **Chapters**, with a silence countdown before you start and beeps that tell you when to be silent and when to speak.
 - **Recording** (version 1.3.0 and later): record **audio only** (`.m4a`) or **video with audio** (`.mp4`) while you read. [How it works](#recording).
+- **Video mode** (version 1.4.0 and later): the text becomes a narrow column at the top of the screen, close to the camera, so your eyes barely move (C key). A camera preview helps you frame the shot.
 - **Readable text:** you choose the font, size, line spacing, column width, colors and the height of the reading line.
 - **Timer** on screen (T key), full screen (F11) and keyboard shortcuts. The black-screen button of presentation remotes (B or .) starts and pauses.
 - **Interface** in English, Portuguese, Spanish, French and German.
@@ -34,7 +35,7 @@ Available from version 1.3.0.
 3. Pausing the text does **not** stop the recording. It ends by itself 3 seconds after the end of the text, or right away with **Esc** (back to the menu), when you close the app, or with the **G** key.
 4. A continuous script makes one file; a script split by files makes one per chapter.
 
-Files are saved in `Videos\Teleprompter\<script name>\` (portable version: `data\gravacoes`, inside the app folder), and you can choose another folder. Nothing is overwritten. The app does not show the camera image, so frame your shot beforehand and close the other camera program. If the camera, the microphone or the disk fails, you get a warning and the teleprompter keeps working.
+Files are saved in `Videos\Teleprompter\<script name>\` (portable version: `data\gravacoes`, inside the app folder), and you can choose another folder. Nothing is overwritten. To frame your shot, use **View camera…** (version 1.4.0 and later), and close any other program that is using the camera. If the camera, the microphone or the disk fails, you get a warning and the teleprompter keeps working.
 
 ## Download and install
 
@@ -74,6 +75,7 @@ Teleprompter gratuito para Windows, feito para ler roteiros enquanto você grava
 - **Rolagem** em ritmo fixo (palavras por minuto ou duração-alvo), **por som** (anda enquanto você fala) ou **por voz** (segue as palavras lidas e volta quando você repete uma frase). O reconhecimento roda no seu computador. O português vem incluído; inglês, espanhol, francês e alemão são baixados uma vez, com confirmação.
 - **Capítulos** com contagem de silêncio antes de começar e bipes que avisam quando ficar em silêncio e quando falar.
 - **Gravação** (a partir da versão 1.3.0): grava **só o áudio** (`.m4a`) ou **vídeo com áudio** (`.mp4`) enquanto você lê. [Como funciona](#gravação).
+- **Modo vídeo** (a partir da versão 1.4.0): o texto vira uma coluna estreita no alto da tela, junto à câmera, e os olhos quase não se movem (tecla C). Uma prévia da câmera ajuda a enquadrar.
 - **Texto legível**, com letra, cores e linha de leitura ajustáveis, temporizador (tecla T), tela cheia (F11) e atalhos. O botão de tela preta dos passadores de slides (B ou .) inicia e pausa.
 - **Interface** em português, inglês, espanhol, francês e alemão.
 - **Roteiro:** abre `.txt` e `.md`, ou aceita texto colado. Cada linha é uma frase, `# Título` começa um capítulo e `[PAUSA]` marca uma pausa longa.
@@ -88,7 +90,7 @@ Disponível a partir da versão 1.3.0.
 3. Pausar o texto **não** para a gravação. Ela termina sozinha 3 segundos depois do fim do texto, ou na hora com **Esc** (volta ao menu), ao fechar o app, ou com a tecla **G**.
 4. Roteiro contínuo gera um arquivo só; roteiro por arquivo, um por capítulo.
 
-Os arquivos ficam em `Vídeos\Teleprompter\<nome do roteiro>\` (versão portátil: `data\gravacoes`, na pasta do app), e você pode escolher outra pasta. Nada é sobrescrito. O app não mostra a imagem da câmera: enquadre antes e feche o outro programa de câmera. Se a câmera, o microfone ou o disco falharem, aparece um aviso e o teleprompter continua funcionando. As gravações ficam só no seu computador.
+Os arquivos ficam em `Vídeos\Teleprompter\<nome do roteiro>\` (versão portátil: `data\gravacoes`, na pasta do app), e você pode escolher outra pasta. Nada é sobrescrito. Para enquadrar, use **Ver a câmera…** (a partir da versão 1.4.0) e feche outros programas que estejam usando a câmera. Se a câmera, o microfone ou o disco falharem, aparece um aviso e o teleprompter continua funcionando. As gravações ficam só no seu computador.
 
 **Aviso do Windows.** O programa não é assinado digitalmente, então o Windows pode mostrar *"O Windows protegeu o computador"*. Clique em **Mais informações → Executar assim mesmo**. Cada versão traz o SHA-256 dos arquivos, para você conferir que baixou o pacote original.
 

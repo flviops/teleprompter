@@ -43,7 +43,8 @@ FFmpeg distribuídas com o programa por versões modificadas.
 O programa funciona sem internet e não envia dados a ninguém. O reconhecimento de
 voz acontece no próprio computador, sem guardar nem transmitir o áudio.
 O programa só grava o microfone e a câmera quando você liga a gravação, que vem
-desligada. O que é gravado fica em arquivos no seu próprio computador e nada é
+desligada. O botão "Ver a câmera" só mostra a imagem na tela, sem gravar, e a câmera
+fica aberta apenas enquanto essa janela está aberta. O que é gravado fica em arquivos no seu próprio computador e nada é
 enviado. A pasta padrão é "Teleprompter", dentro da pasta Vídeos do Windows (na
 versão portátil, "data\gravacoes", ao lado do programa); você pode escolher outra.
 As gravações ficam lá até você apagá-las: desinstalar o programa não as remove,
