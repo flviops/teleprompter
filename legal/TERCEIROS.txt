@@ -14,6 +14,27 @@ Qt 6 e PySide6 / Shiboken6 6.12.1 (interface gráfica)
   modificações). Pedidos de cópia do código-fonte desses componentes também
   podem ser feitos ao titular.
 
+Qt Multimedia 6.12.1 (gravação de áudio e vídeo) faz parte do Qt: mesma licença
+  (LGPL versão 3) e mesmo código-fonte do item acima. Inclui dr_libs (domínio
+  público ou MIT-0), Signalsmith Stretch (MIT) e TLSF (BSD 3 cláusulas); textos em
+  licencas/QtMultimedia-avisos.txt.
+
+FFmpeg 9.0.2 (montagem dos arquivos de áudio e vídeo; avcodec-63, avformat-63,
+avutil-61, swresample-7 e swscale-10)
+  © 2000-2023 the FFmpeg developers. Licença: GNU LGPL versão 2.1 ou posterior
+  (licencas/LGPL-2.1.txt). São as DLLs compiladas pela The Qt Company que vêm no
+  PySide6-Addons 6.12.1, sem alteração, configuradas sem os componentes GPL e sem
+  os não livres. Vão como arquivos separados na pasta do programa e podem ser
+  substituídas por versões compatíveis modificadas pelo usuário. Código-fonte:
+  https://ffmpeg.org/releases/ (versão 9.0.2); os roteiros de compilação ficam em
+  https://code.qt.io/cgit/qt/qt5.git/tree/coin/provisioning. Pedidos de cópia do
+  código-fonte também podem ser feitos ao titular.
+  Partes sob licenças BSD, ISC, MIT, MPL 2.0, Boost e IJG, e a zlib 1.3.1 (© 1995-2024
+  Jean-loup Gailly e Mark Adler): textos em licencas/FFmpeg-avisos.txt. Este
+  software se baseia em parte no trabalho do Independent JPEG Group.
+  Os codificadores H.264 e AAC usados na gravação são os do próprio Windows
+  (Media Foundation) e não vão no pacote.
+
 Vosk 0.3.45 (reconhecimento de voz offline) e Kaldi
   © Alpha Cephei Inc. e colaboradores do Kaldi. Licença: Apache 2.0
   (licencas/Apache-2.0.txt). https://github.com/alphacep/vosk-api

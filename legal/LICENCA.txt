@@ -33,16 +33,22 @@ Salvo autorização por escrito do titular, você não pode:
   d) remover ou alterar avisos de direitos autorais e de licença.
 
 5. COMPONENTES DE TERCEIROS
-O programa inclui componentes de terceiros (como Qt/PySide6, Vosk e o modelo de
-voz em português) regidos pelas suas próprias licenças, listadas em
+O programa inclui componentes de terceiros (como Qt/PySide6, FFmpeg, Vosk e o
+modelo de voz em português) regidos pelas suas próprias licenças, listadas em
 TERCEIROS.txt. Estes termos não restringem os direitos que essas licenças lhe
-garantem. Em especial, a LGPL permite substituir as bibliotecas Qt e PySide6
-distribuídas com o programa por versões modificadas.
+garantem. Em especial, a LGPL permite substituir as bibliotecas Qt, PySide6 e
+FFmpeg distribuídas com o programa por versões modificadas.
 
 6. PRIVACIDADE
 O programa funciona sem internet e não envia dados a ninguém. O reconhecimento de
-voz acontece no próprio computador; o áudio do microfone não é gravado nem
-transmitido. A única conexão que o programa faz é baixar, quando você confirma,
+voz acontece no próprio computador, sem guardar nem transmitir o áudio.
+O programa só grava o microfone e a câmera quando você liga a gravação, que vem
+desligada. O que é gravado fica em arquivos no seu próprio computador e nada é
+enviado. A pasta padrão é "Teleprompter", dentro da pasta Vídeos do Windows (na
+versão portátil, "data\gravacoes", ao lado do programa); você pode escolher outra.
+As gravações ficam lá até você apagá-las: desinstalar o programa não as remove,
+mas apagar a pasta da versão portátil apaga também as que estiverem dentro dela.
+A única conexão que o programa faz é baixar, quando você confirma,
 o modelo de voz de outro idioma do site do Vosk (alphacephei.com); nada é
 enviado além do pedido do arquivo. O botão de doação só abre a página do PayPal no seu navegador quando
 você clica nele; a partir daí vale a política de privacidade do PayPal.
