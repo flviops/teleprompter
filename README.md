@@ -11,6 +11,8 @@ It works offline. In voice mode the text follows the words you read.
 
 ![Reading screen](imagens/reading.png)
 
+![Video mode: a narrow column at the top of the screen, close to the camera](imagens/video-mode.png)
+
 ## Features
 
 - **Three ways to scroll**
