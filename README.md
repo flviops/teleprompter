@@ -37,7 +37,7 @@ Available from version 1.3.0.
 3. Pausing the text does **not** stop the recording. It ends by itself 3 seconds after the end of the text, or right away with **Esc** (back to the menu), when you close the app, or with the **G** key.
 4. A continuous script makes one file; a script split by files makes one per chapter.
 
-Files are saved in `Videos\Teleprompter\<script name>\` (portable version: `data\gravacoes`, inside the app folder), and you can choose another folder. Nothing is overwritten. To frame your shot, use **View camera…** (version 1.4.0 and later), and close any other program that is using the camera. If the camera, the microphone or the disk fails, you get a warning and the teleprompter keeps working.
+Files are saved in `Videos\Teleprompter\<script name>\` or, when the app is installed on another drive, at the root of that drive, such as `D:\Teleprompter\<script name>\` (portable version: `data\gravacoes`, inside the app folder), and you can choose another folder. Nothing is overwritten. To frame your shot, use **View camera…** (version 1.4.0 and later), and close any other program that is using the camera. If the camera, the microphone or the disk fails, you get a warning and the teleprompter keeps working.
 
 ## Download and install
 
@@ -92,7 +92,7 @@ Disponível a partir da versão 1.3.0.
 3. Pausar o texto **não** para a gravação. Ela termina sozinha 3 segundos depois do fim do texto, ou na hora com **Esc** (volta ao menu), ao fechar o app, ou com a tecla **G**.
 4. Roteiro contínuo gera um arquivo só; roteiro por arquivo, um por capítulo.
 
-Os arquivos ficam em `Vídeos\Teleprompter\<nome do roteiro>\` (versão portátil: `data\gravacoes`, na pasta do app), e você pode escolher outra pasta. Nada é sobrescrito. Para enquadrar, use **Ver a câmera…** (a partir da versão 1.4.0) e feche outros programas que estejam usando a câmera. Se a câmera, o microfone ou o disco falharem, aparece um aviso e o teleprompter continua funcionando. As gravações ficam só no seu computador.
+Os arquivos ficam em `Vídeos\Teleprompter\<nome do roteiro>\` ou, com o app instalado em outro disco, na raiz dele, como `D:\Teleprompter\<nome do roteiro>\` (versão portátil: `data\gravacoes`, na pasta do app), e você pode escolher outra pasta. Nada é sobrescrito. Para enquadrar, use **Ver a câmera…** (a partir da versão 1.4.0) e feche outros programas que estejam usando a câmera. Se a câmera, o microfone ou o disco falharem, aparece um aviso e o teleprompter continua funcionando. As gravações ficam só no seu computador.
 
 **Aviso do Windows.** O programa não é assinado digitalmente, então o Windows pode mostrar *"O Windows protegeu o computador"*. Clique em **Mais informações → Executar assim mesmo**. Cada versão traz o SHA-256 dos arquivos, para você conferir que baixou o pacote original.
 
